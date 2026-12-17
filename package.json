@@ -1,0 +1,77 @@
+{
+  "name": "dsh-chemclaw",
+  "version": "0.1.0",
+  "description": "Chemistry workbench for DeepSeek Harness: 13 chemistry MCP tools (PubChem / RDKit / ChEMBL), a report-writing skill, and an in-app molecule drawing board.",
+  "type": "module",
+  "license": "MIT",
+  "main": "index.js",
+  "icon": "icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "client/src/*.js",
+    "client/build.mjs",
+    "client/test/*.mjs",
+    "client/test/*.py",
+    "python/server.py",
+    "python/regression_test.py",
+    "python/build_property_db.py",
+    "python/requirements.txt",
+    "python/data/*.json",
+    "python/vendor/ri/*.py",
+    "python/vendor/ri/LICENSE",
+    "python/vendor/ri/data/*.json",
+    "skills/**",
+    "docs/**",
+    "evals/**",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY.md"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "chemistry",
+    "mcp",
+    "rdkit",
+    "pubchem",
+    "chembl",
+    "molecule-editor",
+    "reaction"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yuxiaoe666/dsh-chemclaw.git"
+  },
+  "homepage": "https://github.com/yuxiaoe666/dsh-chemclaw#readme",
+  "scripts": {
+    "build:client": "node client/build.mjs",
+    "test:client": "node client/test/test_molecule.mjs && node client/test/test_editor.mjs",
+    "test:chemistry": "python python/regression_test.py"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

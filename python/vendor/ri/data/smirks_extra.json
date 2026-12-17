@@ -1,0 +1,3 @@
+{"name": "Aldol addition", "smirks": "[CH3:1][CH:2]=[O:3].[CH3:4][CH:5]=[O:6]>>[CH3:4][CH:5]([OH:6])[CH2:1][CH:2]=[O:3]", "nreact": 2, "nproduct": 1}
+{"name": "Aldol condensation", "smirks": "[CH3:1][CH:2]=[O:3].[CH3:4][CH:5]=[O:6]>>[CH3:1][CH:2]=[CH:5][CH:4]=[O:6].[OH2:3]", "nreact": 2, "nproduct": 2}
+{"name": "Wittig reaction", "smirks": "[O:1]=[CH:2][c:3].[CH2:4]=[P:5]([c:6])([c:7])[c:8]>>[CH2:4]=[CH:2][c:3].[O:1]=[P:5]([c:6])([c:7])[c:8]", "nreact": 2, "nproduct": 2}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="dsh-chemclaw">
+  <rect width="128" height="128" rx="28" fill="#0f4c5c"/>
+  <g fill="none" stroke="#e8fff7" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M64 24 L98 44 L98 84 L64 104 L30 84 L30 44 Z"/>
+    <path d="M64 44 L82 54 L82 74 L64 84 L46 74 L46 54 Z" stroke-width="4" opacity=".75"/>
+  </g>
+  <circle cx="64" cy="24" r="9" fill="#ffd166"/>
+  <circle cx="30" cy="44" r="7" fill="#06d6a0"/>
+  <circle cx="98" cy="84" r="7" fill="#ef476f"/>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Chemclaw Chemistry Workbench",
+    "description": "Chemistry MCP tools (PubChem / RDKit / ChEMBL), a compound-report skill, and an in-app molecule drawing board."
+  }
+}

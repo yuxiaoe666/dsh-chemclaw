@@ -1,0 +1,3321 @@
+{
+"RXNO_0000000": {
+"label": "molecular skeleton joining reaction",
+"synonyms": [
+"coupling reaction"
+]
+},
+"RXNO_0000001": {
+"label": "planned reaction step",
+"synonyms": []
+},
+"RXNO_0000002": {
+"label": "carbon-carbon coupling reaction",
+"synonyms": []
+},
+"RXNO_0000003": {
+"label": "Perkin reaction",
+"synonyms": []
+},
+"RXNO_0000004": {
+"label": "obsolete: ring reaction",
+"synonyms": []
+},
+"RXNO_0000005": {
+"label": "ring formation reaction step",
+"synonyms": []
+},
+"RXNO_0000006": {
+"label": "Diels-Alder reaction",
+"synonyms": [
+"Diels-Alder coupling",
+"Diels-Alder cycloaddition"
+]
+},
+"RXNO_0000007": {
+"label": "ene reaction",
+"synonyms": []
+},
+"RXNO_0000008": {
+"label": "conjugate addition",
+"synonyms": [
+"nucleophilic conjugate addition"
+]
+},
+"RXNO_0000009": {
+"label": "Michael addition",
+"synonyms": [
+"Michael reaction"
+]
+},
+"RXNO_0000010": {
+"label": "functional modification",
+"synonyms": []
+},
+"RXNO_0000011": {
+"label": "functional group modification",
+"synonyms": []
+},
+"RXNO_0000012": {
+"label": "functional group oxidation",
+"synonyms": []
+},
+"RXNO_0000013": {
+"label": "diazotisation",
+"synonyms": [
+"diazotization"
+]
+},
+"RXNO_0000014": {
+"label": "Grignard reaction",
+"synonyms": []
+},
+"RXNO_0000015": {
+"label": "Wittig reaction",
+"synonyms": [
+"Wittig condensation",
+"Wittig olefination"
+]
+},
+"RXNO_0000016": {
+"label": "aldol addition",
+"synonyms": [
+"aldol reaction"
+]
+},
+"RXNO_0000017": {
+"label": "aldol condensation",
+"synonyms": []
+},
+"RXNO_0000018": {
+"label": "1,3-dipolar cycloaddition",
+"synonyms": []
+},
+"RXNO_0000019": {
+"label": "",
+"synonyms": []
+},
+"RXNO_0000020": {
+"label": "",
+"synonyms": []
+},
+"RXNO_0000021": {
+"label": "Sandmeyer reaction",
+"synonyms": []
+},
+"RXNO_0000022": {
+"label": "Gattermann halogenation",
+"synonyms": [
+"Gattermann reaction"
+]
+},
+"RXNO_0000023": {
+"label": "Koerner-Contardi reaction",
+"synonyms": []
+},
+"RXNO_0000024": {
+"label": "Heck reaction",
+"synonyms": [
+"Heck-Mizoroki reaction",
+"Mizoroki-Heck reaction"
+]
+},
+"RXNO_0000025": {
+"label": "rearrangement step",
+"synonyms": []
+},
+"RXNO_0000026": {
+"label": "Beckmann rearrangement",
+"synonyms": []
+},
+"RXNO_0000027": {
+"label": "",
+"synonyms": []
+},
+"RXNO_0000028": {
+"label": "Cope rearrangement",
+"synonyms": []
+},
+"RXNO_0000029": {
+"label": "oxy-Cope rearrangement",
+"synonyms": []
+},
+"RXNO_0000030": {
+"label": "molecular skeleton insertion reaction",
+"synonyms": []
+},
+"RXNO_0000031": {
+"label": "Baeyer-Villiger oxidation",
+"synonyms": [
+"B-V reaction",
+"Baeyer-Villiger oxidative rearrangement",
+"Baeyer-Villiger reaction",
+"Baeyer-Villiger rearrangement"
+]
+},
+"RXNO_0000032": {
+"label": "Mannich reaction",
+"synonyms": []
+},
+"RXNO_0000033": {
+"label": "",
+"synonyms": []
+},
+"RXNO_0000034": {
+"label": "Mitsunobu reaction",
+"synonyms": []
+},
+"RXNO_0000035": {
+"label": "Stille coupling",
+"synonyms": [
+"Stille reaction"
+]
+},
+"RXNO_0000036": {
+"label": "Reformatsky reaction",
+"synonyms": [
+"Reformatskii reaction"
+]
+},
+"RXNO_0000037": {
+"label": "functional group reduction",
+"synonyms": []
+},
+"RXNO_0000038": {
+"label": "Clemmensen reduction",
+"synonyms": []
+},
+"RXNO_0000039": {
+"label": "carbon-carbon homocoupling reaction",
+"synonyms": []
+},
+"RXNO_0000040": {
+"label": "Ullmann reaction",
+"synonyms": []
+},
+"RXNO_0000041": {
+"label": "addition reaction step",
+"synonyms": []
+},
+"RXNO_0000042": {
+"label": "Birch reduction",
+"synonyms": []
+},
+"RXNO_0000043": {
+"label": "Claisen condensation",
+"synonyms": []
+},
+"RXNO_0000044": {
+"label": "Knoevenagel condensation",
+"synonyms": []
+},
+"RXNO_0000045": {
+"label": "Friedel-Crafts acylation",
+"synonyms": []
+},
+"RXNO_0000046": {
+"label": "Friedel-Crafts alkylation",
+"synonyms": []
+},
+"RXNO_0000047": {
+"label": "Oppenauer oxidation",
+"synonyms": []
+},
+"RXNO_0000048": {
+"label": "Prins reaction",
+"synonyms": []
+},
+"RXNO_0000049": {
+"label": "intramolecular Prins reaction",
+"synonyms": []
+},
+"RXNO_0000050": {
+"label": "pinacol rearrangement",
+"synonyms": []
+},
+"RXNO_0000051": {
+"label": "Wolff rearrangement",
+"synonyms": []
+},
+"RXNO_0000052": {
+"label": "fused-ring-system formation",
+"synonyms": []
+},
+"RXNO_0000053": {
+"label": "Bischler-Napieralski reaction",
+"synonyms": [
+"Bischler-Napieralski 3,4-dihydroisoquinoline synthesis",
+"Bischler-Napieralski dihydroisoquinoline synthesis",
+"Bischler-Napieralski isoquinoline synthesis"
+]
+},
+"RXNO_0000054": {
+"label": "Curtius rearrangement",
+"synonyms": [
+"Curtius degradation",
+"Curtius reaction"
+]
+},
+"RXNO_0000055": {
+"label": "Vilsmeier-Haack reaction",
+"synonyms": [
+"Vilsmeier-Haack formylation"
+]
+},
+"RXNO_0000056": {
+"label": "Horner-Wadsworth-Emmons reaction",
+"synonyms": [
+"Emmons reaction",
+"Horner-Emmons reaction",
+"Horner-Emmons-Wadsworth reaction",
+"Horner-Wadsworth-Emmons (HWE) olefination",
+"Horner-Wadsworth-Emmons olefination",
+"Horner-Wittig reaction",
+"Wadsworth-Emmons olefination",
+"Wadsworth-Emmons reaction",
+"Wadsworth-Emmons-Horner reaction",
+"Wittig-Horner reaction"
+]
+},
+"RXNO_0000057": {
+"label": "Horner reaction",
+"synonyms": []
+},
+"RXNO_0000058": {
+"label": "Ritter reaction",
+"synonyms": []
+},
+"RXNO_0000059": {
+"label": "Pictet-Spengler reaction",
+"synonyms": [
+"Pictet-Spengler isoquinoline synthesis",
+"Pictet-Spengler tetrahydroisoquinoline synthesis"
+]
+},
+"RXNO_0000060": {
+"label": "Arbuzov reaction",
+"synonyms": [
+"Michaelis-Arbuzov phosphonate synthesis",
+"Michaelis-Arbuzov reaction"
+]
+},
+"RXNO_0000061": {
+"label": "Mukaiyama aldol condensation",
+"synonyms": [
+"Mukaiyama aldol addition",
+"Mukaiyama aldol reaction"
+]
+},
+"RXNO_0000062": {
+"label": "Skraup reaction",
+"synonyms": [
+"Skraup quinoline synthesis"
+]
+},
+"RXNO_0000063": {
+"label": "Arndt-Eistert reaction",
+"synonyms": [
+"Arndt-Eistert synthesis"
+]
+},
+"RXNO_0000064": {
+"label": "Fischer indole synthesis",
+"synonyms": [
+"Fischer indolisation",
+"Fischer indolization"
+]
+},
+"RXNO_0000065": {
+"label": "Dieckmann cyclisation",
+"synonyms": [
+"Dieckmann condensation",
+"Dieckmann cyclization",
+"Dieckmann reaction"
+]
+},
+"RXNO_0000066": {
+"label": "Staudinger reaction",
+"synonyms": [
+"Staudinger ligation",
+"Staudinger reduction"
+]
+},
+"RXNO_0000067": {
+"label": "benzidine rearrangement",
+"synonyms": []
+},
+"RXNO_0000068": {
+"label": "semidine rearrangement",
+"synonyms": []
+},
+"RXNO_0000069": {
+"label": "Dimroth rearrangement",
+"synonyms": []
+},
+"RXNO_0000070": {
+"label": "chain lengthening",
+"synonyms": []
+},
+"RXNO_0000071": {
+"label": "Edman degradation",
+"synonyms": []
+},
+"RXNO_0000072": {
+"label": "Reimer-Tiemann reaction",
+"synonyms": []
+},
+"RXNO_0000073": {
+"label": "cleaving reaction",
+"synonyms": []
+},
+"RXNO_0000074": {
+"label": "Wurtz reaction",
+"synonyms": [
+"Wurtz coupling"
+]
+},
+"RXNO_0000075": {
+"label": "benzilic acid rearrangement",
+"synonyms": []
+},
+"RXNO_0000076": {
+"label": "Baylis-Hillman reaction",
+"synonyms": [
+"MBH reaction",
+"Morita-Baylis-Hillman reaction"
+]
+},
+"RXNO_0000077": {
+"label": "Darzens reaction",
+"synonyms": [
+"Darzens condensation",
+"Darzens-Claisen reaction",
+"glycidic ester condensation"
+]
+},
+"RXNO_0000078": {
+"label": "protection reaction",
+"synonyms": []
+},
+"RXNO_0000079": {
+"label": "Boc protection",
+"synonyms": []
+},
+"RXNO_0000080": {
+"label": "Peterson olefination",
+"synonyms": [
+"Peterson reaction"
+]
+},
+"RXNO_0000081": {
+"label": "Ullmann condensation",
+"synonyms": [
+"Ullmann ether synthesis"
+]
+},
+"RXNO_0000082": {
+"label": "Goldberg reaction",
+"synonyms": []
+},
+"RXNO_0000083": {
+"label": "Paternò–Büchi reaction",
+"synonyms": [
+"Paterno-Buchi reaction"
+]
+},
+"RXNO_0000084": {
+"label": "Barbier reaction",
+"synonyms": []
+},
+"RXNO_0000085": {
+"label": "acyloin condensation",
+"synonyms": []
+},
+"RXNO_0000086": {
+"label": "Henry reaction",
+"synonyms": [
+"nitro-aldol reaction",
+"nitroaldol reaction"
+]
+},
+"RXNO_0000087": {
+"label": "Barton reaction",
+"synonyms": []
+},
+"RXNO_0000088": {
+"label": "Negishi coupling",
+"synonyms": [
+"Negishi cross-coupling"
+]
+},
+"RXNO_0000089": {
+"label": "Meerwein-Ponndorf-Verley reduction",
+"synonyms": []
+},
+"RXNO_0000090": {
+"label": "Williamson ether synthesis",
+"synonyms": [
+"Williamson etherification"
+]
+},
+"RXNO_0000091": {
+"label": "Wittig methylenation",
+"synonyms": []
+},
+"RXNO_0000092": {
+"label": "aza-Diels-Alder reaction",
+"synonyms": [
+"aza Diels-Alder cycloaddition",
+"aza Diels-Alder reaction",
+"aza-Diels-Alder cycloaddition",
+"azo Diels-Alder cycloaddition",
+"azo Diels-Alder reaction",
+"azo-Diels-Alder cycloaddition",
+"azo-Diels-Alder reaction"
+]
+},
+"RXNO_0000093": {
+"label": "extrusion reaction",
+"synonyms": []
+},
+"RXNO_0000094": {
+"label": "Ramberg-Bäcklund reaction",
+"synonyms": [
+"Ramberg-Backlund reaction"
+]
+},
+"RXNO_0000095": {
+"label": "Fischer-Hepp rearrangement",
+"synonyms": []
+},
+"RXNO_0000096": {
+"label": "azo coupling",
+"synonyms": []
+},
+"RXNO_0000097": {
+"label": "imino-Reformatsky reaction",
+"synonyms": [
+"imino Reformatsky reaction"
+]
+},
+"RXNO_0000098": {
+"label": "Glaser coupling",
+"synonyms": []
+},
+"RXNO_0000099": {
+"label": "Eglinton reaction",
+"synonyms": [
+"Eglinton coupling"
+]
+},
+"RXNO_0000100": {
+"label": "Cadiot-Chodkiewicz coupling",
+"synonyms": []
+},
+"RXNO_0000101": {
+"label": "Leuckart reaction",
+"synonyms": []
+},
+"RXNO_0000102": {
+"label": "Leuckart-Wallach reaction",
+"synonyms": [
+"Wallach reaction"
+]
+},
+"RXNO_0000103": {
+"label": "Gabriel synthesis",
+"synonyms": []
+},
+"RXNO_0000104": {
+"label": "Ing-Manske procedure",
+"synonyms": []
+},
+"RXNO_0000105": {
+"label": "end-of-chain chain shortening",
+"synonyms": []
+},
+"RXNO_0000106": {
+"label": "Hunsdiecker reaction",
+"synonyms": [
+"Borodin reaction",
+"Borodine reaction"
+]
+},
+"RXNO_0000107": {
+"label": "malonic ester synthesis",
+"synonyms": []
+},
+"RXNO_0000108": {
+"label": "ring expansion",
+"synonyms": [
+"ring enlargement"
+]
+},
+"RXNO_0000109": {
+"label": "Pfitzinger reaction",
+"synonyms": [
+"Pfitzinger quinoline synthesis",
+"Pfitzinger-Borsche reaction"
+]
+},
+"RXNO_0000110": {
+"label": "fragmentation reaction",
+"synonyms": []
+},
+"RXNO_0000111": {
+"label": "Grob fragmentation",
+"synonyms": []
+},
+"RXNO_0000112": {
+"label": "",
+"synonyms": []
+},
+"RXNO_0000113": {
+"label": "Brook rearrangement",
+"synonyms": []
+},
+"RXNO_0000114": {
+"label": "Nicholas reaction",
+"synonyms": []
+},
+"RXNO_0000115": {
+"label": "Nicholas reaction, nucleophilic heteroatom centre",
+"synonyms": []
+},
+"RXNO_0000116": {
+"label": "Nicholas reaction, nucleophilic carbon centre",
+"synonyms": []
+},
+"RXNO_0000117": {
+"label": "Julia olefination",
+"synonyms": [
+"Julia-Lythgoe olefination"
+]
+},
+"RXNO_0000118": {
+"label": "Sommelet reaction",
+"synonyms": []
+},
+"RXNO_0000119": {
+"label": "Bouveault-Blanc reaction",
+"synonyms": [
+"Bouveault-Blanc procedure",
+"Bouveault-Blanc reduction"
+]
+},
+"RXNO_0000120": {
+"label": "Payne rearrangement",
+"synonyms": []
+},
+"RXNO_0000121": {
+"label": "aza-Payne rearrangement",
+"synonyms": []
+},
+"RXNO_0000122": {
+"label": "Baker-Venkataraman rearrangement",
+"synonyms": []
+},
+"RXNO_0000123": {
+"label": "molecular skeleton elimination reaction",
+"synonyms": []
+},
+"RXNO_0000124": {
+"label": "Bamford-Stevens reaction",
+"synonyms": []
+},
+"RXNO_0000125": {
+"label": "Shapiro reaction",
+"synonyms": []
+},
+"RXNO_0000126": {
+"label": "Doebner reaction",
+"synonyms": []
+},
+"RXNO_0000127": {
+"label": "Balz-Schiemann reaction",
+"synonyms": [
+"Schiemann reaction"
+]
+},
+"RXNO_0000128": {
+"label": "Kolbe electrolysis",
+"synonyms": [
+"Crum-Brown-Walker reaction",
+"Kolbe electrolytic synthesis",
+"Kolbe electrosynthesis",
+"Kolbe reaction"
+]
+},
+"RXNO_0000129": {
+"label": "Ugi reaction",
+"synonyms": [
+"4CC",
+"Ugi four-component condensation",
+"Ugi-4CR"
+]
+},
+"RXNO_0000130": {
+"label": "Wacker-Tsuji oxidation",
+"synonyms": [
+"Wacker oxidation",
+"Wacker reaction"
+]
+},
+"RXNO_0000131": {
+"label": "Wacker process",
+"synonyms": []
+},
+"RXNO_0000132": {
+"label": "Monsanto process",
+"synonyms": []
+},
+"RXNO_0000133": {
+"label": "Cativa process",
+"synonyms": []
+},
+"RXNO_0000134": {
+"label": "Barton-McCombie deoxygenation",
+"synonyms": [
+"Barton deoxygenation",
+"Barton reduction"
+]
+},
+"RXNO_0000135": {
+"label": "Barton decarboxylation",
+"synonyms": []
+},
+"RXNO_0000136": {
+"label": "Rosenmund reduction",
+"synonyms": [
+"Rosenmund reaction"
+]
+},
+"RXNO_0000137": {
+"label": "Sonogashira coupling",
+"synonyms": [
+"Hagihara-Sonogashira coupling",
+"Sonogashira cross-coupling",
+"Sonogashira reaction"
+]
+},
+"RXNO_0000138": {
+"label": "benzoin condensation",
+"synonyms": [
+"benzoin addition"
+]
+},
+"RXNO_0000139": {
+"label": "Gattermann reaction",
+"synonyms": []
+},
+"RXNO_0000140": {
+"label": "Suzuki-Miyaura coupling",
+"synonyms": [
+"Suzuki coupling reaction",
+"Suzuki cross-coupling",
+"Suzuki cross-coupling reaction",
+"Suzuki reaction",
+"Suzuki-Miyaura coupling",
+"Suzuki-Miyaura coupling reaction",
+"Suzuki-Miyaura cross-coupling",
+"Suzuki-Miyaura cross-coupling reaction",
+"Suzuki-Miyaura reaction"
+]
+},
+"RXNO_0000141": {
+"label": "Sharpless asymmetric epoxidation",
+"synonyms": [
+"Katsuki-Sharpless asymmetric epoxidation",
+"Katsuki-Sharpless epoxidation",
+"Sharpless epoxidation",
+"Sharpless-Katsuki asymmetric epoxidation",
+"Sharpless-Katsuki epoxidation"
+]
+},
+"RXNO_0000142": {
+"label": "Sharpless asymmetric dihydroxylation",
+"synonyms": [
+"Sharpless bishydroxylation",
+"Sharpless hydroxylation"
+]
+},
+"RXNO_0000143": {
+"label": "Sharpless asymmetric aminohydroxylation",
+"synonyms": [
+"Sharpless oxyamination"
+]
+},
+"RXNO_0000144": {
+"label": "Kumada coupling",
+"synonyms": [
+"Kharasch cross-coupling",
+"Kumada cross-coupling"
+]
+},
+"RXNO_0000145": {
+"label": "Barbier-Wieland degradation",
+"synonyms": [
+"Barbier-Wieland procedure"
+]
+},
+"RXNO_0000146": {
+"label": "Corey-Fuchs reaction",
+"synonyms": [
+"Ramirez-Corey-Fuchs reaction"
+]
+},
+"RXNO_0000147": {
+"label": "Emde degradation",
+"synonyms": [
+"Emde reaction",
+"Emde reduction"
+]
+},
+"RXNO_0000148": {
+"label": "Claisen rearrangement",
+"synonyms": []
+},
+"RXNO_0000149": {
+"label": "Ireland-Claisen rearrangement",
+"synonyms": []
+},
+"RXNO_0000150": {
+"label": "joining with rearrangement",
+"synonyms": []
+},
+"RXNO_0000151": {
+"label": "Bellus-Claisen rearrangement",
+"synonyms": []
+},
+"RXNO_0000152": {
+"label": "Eschenmoser-Claisen rearrangement",
+"synonyms": []
+},
+"RXNO_0000153": {
+"label": "Johnson-Claisen rearrangement",
+"synonyms": []
+},
+"RXNO_0000154": {
+"label": "Swern oxidation",
+"synonyms": []
+},
+"RXNO_0000155": {
+"label": "Finkelstein reaction",
+"synonyms": []
+},
+"RXNO_0000156": {
+"label": "Lossen rearrangement",
+"synonyms": []
+},
+"RXNO_0000157": {
+"label": "Nef reaction",
+"synonyms": []
+},
+"RXNO_0000158": {
+"label": "Japp-Klingemann reaction",
+"synonyms": []
+},
+"RXNO_0000159": {
+"label": "Doebner-Miller reaction",
+"synonyms": [
+"Doebner-von Miller reaction",
+"Skraup-Doebner-von Miller quinoline synthesis"
+]
+},
+"RXNO_0000160": {
+"label": "Fmoc protection",
+"synonyms": []
+},
+"RXNO_0000161": {
+"label": "Paal-Knorr synthesis",
+"synonyms": []
+},
+"RXNO_0000162": {
+"label": "Paal-Knorr furan synthesis",
+"synonyms": []
+},
+"RXNO_0000163": {
+"label": "Paal-Knorr thiophene synthesis",
+"synonyms": []
+},
+"RXNO_0000164": {
+"label": "Paal-Knorr pyrrole synthesis",
+"synonyms": []
+},
+"RXNO_0000165": {
+"label": "Schotten-Baumann reaction",
+"synonyms": []
+},
+"RXNO_0000166": {
+"label": "Hofmann elimination",
+"synonyms": [
+"exhaustive methylation",
+"Hofmann degradation"
+]
+},
+"RXNO_0000167": {
+"label": "Fischer-Speier esterification",
+"synonyms": [
+"Fischer esterification"
+]
+},
+"RXNO_0000168": {
+"label": "Weerman reaction",
+"synonyms": [
+"Weerman degradation",
+"Weerman's reaction"
+]
+},
+"RXNO_0000169": {
+"label": "Dakin reaction",
+"synonyms": []
+},
+"RXNO_0000170": {
+"label": "Schmidt rearrangement, carboxylic acid",
+"synonyms": []
+},
+"RXNO_0000171": {
+"label": "Schmidt rearrangement, ketone",
+"synonyms": []
+},
+"RXNO_0000172": {
+"label": "Schmidt rearrangement, tertiary alcohol",
+"synonyms": []
+},
+"RXNO_0000173": {
+"label": "Schmidt rearrangement, alkene",
+"synonyms": []
+},
+"RXNO_0000174": {
+"label": "Sommelet-Hauser rearrangement",
+"synonyms": []
+},
+"RXNO_0000175": {
+"label": "Dakin-West reaction",
+"synonyms": []
+},
+"RXNO_0000176": {
+"label": "Beckmann fragmentation",
+"synonyms": []
+},
+"RXNO_0000177": {
+"label": "Kharasch reaction",
+"synonyms": [
+"Kharasch addition reaction"
+]
+},
+"RXNO_0000178": {
+"label": "Kharasch-Sosnovsky reaction",
+"synonyms": []
+},
+"RXNO_0000179": {
+"label": "Elbs persulfate oxidation, phenol variant",
+"synonyms": []
+},
+"RXNO_0000180": {
+"label": "Elbs persulfate oxidation, tolyl variant",
+"synonyms": []
+},
+"RXNO_0000181": {
+"label": "Boyland-Sims oxidation",
+"synonyms": []
+},
+"RXNO_0000182": {
+"label": "Kolbe-Schmitt reaction",
+"synonyms": []
+},
+"RXNO_0000183": {
+"label": "Perkow reaction",
+"synonyms": []
+},
+"RXNO_0000184": {
+"label": "Pfitzner-Moffatt oxidation",
+"synonyms": [
+"Moffatt oxidation"
+]
+},
+"RXNO_0000185": {
+"label": "Willgerodt reaction",
+"synonyms": []
+},
+"RXNO_0000186": {
+"label": "Willgerodt-Kindler reaction",
+"synonyms": []
+},
+"RXNO_0000187": {
+"label": "Tishchenko reaction",
+"synonyms": []
+},
+"RXNO_0000188": {
+"label": "Zimmermann reaction",
+"synonyms": []
+},
+"RXNO_0000189": {
+"label": "Neber rearrangement",
+"synonyms": []
+},
+"RXNO_0000190": {
+"label": "",
+"synonyms": []
+},
+"RXNO_0000191": {
+"label": "Nozaki-Hiyama-Kishi reaction",
+"synonyms": [
+"Nozaki reaction",
+"Nozaki-Hiyama-Kishi coupling",
+"Nozaki-Kishi reaction"
+]
+},
+"RXNO_0000192": {
+"label": "Buchwald-Hartwig amination",
+"synonyms": [
+"Buchwald-Hartwig reaction"
+]
+},
+"RXNO_0000193": {
+"label": "Hiyama coupling",
+"synonyms": [
+"Hiyama cross-coupling"
+]
+},
+"RXNO_0000194": {
+"label": "Stevens rearrangement",
+"synonyms": []
+},
+"RXNO_0000195": {
+"label": "Stevens rearrangement, ammonium",
+"synonyms": []
+},
+"RXNO_0000196": {
+"label": "Stevens rearrangement, sulfonium",
+"synonyms": []
+},
+"RXNO_0000197": {
+"label": "aza-Cope rearrangement",
+"synonyms": []
+},
+"RXNO_0000198": {
+"label": "2-aza-Cope rearrangement",
+"synonyms": []
+},
+"RXNO_0000199": {
+"label": "3-aza-Cope rearrangement",
+"synonyms": [
+"amino-Claisen rearrangement",
+"aza-Claisen rearrangement"
+]
+},
+"RXNO_0000200": {
+"label": "1-aza-Cope rearrangement",
+"synonyms": []
+},
+"RXNO_0000201": {
+"label": "Steglich rearrangement",
+"synonyms": []
+},
+"RXNO_0000202": {
+"label": "ring rearrangement",
+"synonyms": []
+},
+"RXNO_0000203": {
+"label": "deprotection reaction",
+"synonyms": []
+},
+"RXNO_0000204": {
+"label": "multiple-bond metathesis",
+"synonyms": [
+"metathesis",
+"multiple bond metathesis"
+]
+},
+"RXNO_0000205": {
+"label": "ring breaking",
+"synonyms": [
+"ring opening",
+"selective ring opening"
+]
+},
+"RXNO_0000206": {
+"label": "ring contraction",
+"synonyms": []
+},
+"RXNO_0000207": {
+"label": "Strecker reaction",
+"synonyms": []
+},
+"RXNO_0000208": {
+"label": "aromatic Claisen rearrangement",
+"synonyms": []
+},
+"RXNO_0000209": {
+"label": "Nazarov cyclisation",
+"synonyms": [
+"Nazarov cyclization"
+]
+},
+"RXNO_0000210": {
+"label": "Fleming-Tamao oxidation",
+"synonyms": [
+"Fleming oxidation",
+"Tamao-Fleming oxidation"
+]
+},
+"RXNO_0000211": {
+"label": "Tamao oxidation",
+"synonyms": [
+"Tamao-Kumada oxidation"
+]
+},
+"RXNO_0000212": {
+"label": "Sakurai reaction, aldehyde or ketone",
+"synonyms": []
+},
+"RXNO_0000213": {
+"label": "Sakurai reaction, enone",
+"synonyms": []
+},
+"RXNO_0000214": {
+"label": "Sakurai reaction, acid chloride",
+"synonyms": []
+},
+"RXNO_0000215": {
+"label": "Sakurai reaction, acetal or ketal",
+"synonyms": []
+},
+"RXNO_0000216": {
+"label": "imine Sakurai reaction",
+"synonyms": []
+},
+"RXNO_0000217": {
+"label": "Sakurai reaction, epoxide",
+"synonyms": []
+},
+"RXNO_0000218": {
+"label": "Cannizzaro reaction",
+"synonyms": []
+},
+"RXNO_0000219": {
+"label": "crossed Cannizzaro reaction",
+"synonyms": []
+},
+"RXNO_0000220": {
+"label": "Pummerer rearrangement",
+"synonyms": [
+"Pummerer methyl sulfoxide rearrangement"
+]
+},
+"RXNO_0000221": {
+"label": "Polonovski reaction",
+"synonyms": []
+},
+"RXNO_0000222": {
+"label": "Polonovski-Potier reaction",
+"synonyms": [
+"Potier-Polonovski reaction"
+]
+},
+"RXNO_0000223": {
+"label": "Menshutkin reaction",
+"synonyms": [
+"Menschutkin reaction"
+]
+},
+"RXNO_0000224": {
+"label": "Strecker degradation",
+"synonyms": []
+},
+"RXNO_0000225": {
+"label": "Wohl-Ziegler bromination",
+"synonyms": [
+"Wohl-Ziegler reaction"
+]
+},
+"RXNO_0000226": {
+"label": "Wolff-Kishner reduction",
+"synonyms": []
+},
+"RXNO_0000227": {
+"label": "Wolff-Kishner reduction, Huang-Minlon modification",
+"synonyms": [
+"Huang-Minlon modification"
+]
+},
+"RXNO_0000228": {
+"label": "Zemplen transesterification",
+"synonyms": [
+"Zemplen procedure"
+]
+},
+"RXNO_0000229": {
+"label": "Ferrier rearrangement",
+"synonyms": [
+"Ferrier reaction"
+]
+},
+"RXNO_0000230": {
+"label": "aza-Ferrier rearrangement",
+"synonyms": [
+"aza-Ferrier reaction"
+]
+},
+"RXNO_0000231": {
+"label": "aza-ene reaction",
+"synonyms": []
+},
+"RXNO_0000232": {
+"label": "Petasis reaction",
+"synonyms": [
+"Petasis three-component coupling"
+]
+},
+"RXNO_0000233": {
+"label": "Achmatowicz rearrangement",
+"synonyms": []
+},
+"RXNO_0000234": {
+"label": "aza-Achmatowicz rearrangement",
+"synonyms": []
+},
+"RXNO_0000235": {
+"label": "aza-Henry reaction",
+"synonyms": []
+},
+"RXNO_0000236": {
+"label": "Biginelli reaction",
+"synonyms": [
+"Biginelli condensation",
+"Biginelli pyrimidone synthesis",
+"Biginelli three-component reaction"
+]
+},
+"RXNO_0000237": {
+"label": "Blaise reaction",
+"synonyms": []
+},
+"RXNO_0000238": {
+"label": "Katritzky pyrylium-pyridinium method",
+"synonyms": []
+},
+"RXNO_0000239": {
+"label": "metalla-aza-Claisen rearrangement",
+"synonyms": []
+},
+"RXNO_0000240": {
+"label": "Bergman cyclisation",
+"synonyms": [
+"Bergman cyclization",
+"Bergman reaction",
+"Masamune-Bergman cyclisation",
+"Masamune-Bergman cyclization"
+]
+},
+"RXNO_0000241": {
+"label": "nitro-Michael reaction",
+"synonyms": []
+},
+"RXNO_0000242": {
+"label": "Noyori asymmetric hydrogenation, alkene",
+"synonyms": [
+"Noyori hydrogenation, alkene"
+]
+},
+"RXNO_0000243": {
+"label": "Noyori asymmetric hydrogenation, carbonyl",
+"synonyms": [
+"Noyori hydrogenation, carbonyl"
+]
+},
+"RXNO_0000244": {
+"label": "Passerini reaction",
+"synonyms": []
+},
+"RXNO_0000245": {
+"label": "ring-closing metathesis",
+"synonyms": [
+"RCM",
+"ring closing alkene metathesis",
+"ring closing metathesis",
+"ring closing olefin metathesis",
+"ring-closing alkene metathesis",
+"ring-closing olefin metathesis"
+]
+},
+"RXNO_0000246": {
+"label": "polymerisation reaction",
+"synonyms": [
+"polymerisation",
+"polymerization",
+"polymerization reaction"
+]
+},
+"RXNO_0000247": {
+"label": "ring-opening metathesis polymerisation",
+"synonyms": [
+"ROMP",
+"ring-opening metathesis polymerization"
+]
+},
+"RXNO_0000248": {
+"label": "Carroll rearrangement",
+"synonyms": [
+"Kimel-Cope rearrangement"
+]
+},
+"RXNO_0000249": {
+"label": "Bose-Mitsunobu reaction",
+"synonyms": []
+},
+"RXNO_0000250": {
+"label": "Fritsch-Buttenberg-Wiechell rearrangement",
+"synonyms": []
+},
+"RXNO_0000251": {
+"label": "Stork-Wittig olefination",
+"synonyms": []
+},
+"RXNO_0000252": {
+"label": "Cadogan carbazole synthesis",
+"synonyms": []
+},
+"RXNO_0000253": {
+"label": "Cadogan coupling",
+"synonyms": []
+},
+"RXNO_0000254": {
+"label": "MacDonald condensation",
+"synonyms": []
+},
+"RXNO_0000255": {
+"label": "Zweifel diene synthesis",
+"synonyms": []
+},
+"RXNO_0000256": {
+"label": "Dess-Martin oxidation",
+"synonyms": [
+"Dess-Martin periodinane oxidation"
+]
+},
+"RXNO_0000257": {
+"label": "Criegee oxidation",
+"synonyms": [
+"Criegee glycol cleavage",
+"Criegee reaction"
+]
+},
+"RXNO_0000258": {
+"label": "Simmons-Smith reaction",
+"synonyms": [
+"Simmons-Smith cyclopropanation"
+]
+},
+"RXNO_0000259": {
+"label": "Wittig rearrangement",
+"synonyms": []
+},
+"RXNO_0000260": {
+"label": "[1,2]-Wittig rearrangement",
+"synonyms": [
+"1,2-Wittig rearrangement",
+"[1,2] Wittig rearrangement"
+]
+},
+"RXNO_0000261": {
+"label": "[2,3]-Wittig rearrangement",
+"synonyms": [
+"2,3-Wittig rearrangement",
+"[2,3] Wittig rearrangement"
+]
+},
+"RXNO_0000262": {
+"label": "[1,2]-aza-Wittig rearrangement",
+"synonyms": [
+"1,2-aza-Wittig rearrangement",
+"[1,2] aza-Wittig rearrangement"
+]
+},
+"RXNO_0000263": {
+"label": "[2,3]-aza-Wittig rearrangement",
+"synonyms": [
+"2,3-aza-Wittig rearrangement",
+"[2,3] aza-Wittig rearrangement"
+]
+},
+"RXNO_0000264": {
+"label": "aza-Baylis-Hillman reaction",
+"synonyms": [
+"aza-Morita-Baylis-Hillman reaction"
+]
+},
+"RXNO_0000265": {
+"label": "aza-Wittig reaction",
+"synonyms": []
+},
+"RXNO_0000266": {
+"label": "Fenton reaction",
+"synonyms": [
+"Fenton's reaction"
+]
+},
+"RXNO_0000267": {
+"label": "",
+"synonyms": []
+},
+"RXNO_0000268": {
+"label": "Hantzsch pyridine synthesis",
+"synonyms": [
+"Hantzsch dihydropyridine synthesis"
+]
+},
+"RXNO_0000269": {
+"label": "alkyne-azide click reaction",
+"synonyms": [
+"\"click\" reaction",
+"'click' reaction",
+"alkyne-azide Huisgen cycloaddition",
+"alkyne-azide Huisgen reaction",
+"azide-alkyne Huisgen cycloaddition",
+"azide-alkyne Huisgen reaction",
+"azide-alkyne click reaction",
+"click reaction"
+]
+},
+"RXNO_0000270": {
+"label": "copper(I)-catalyzed azide-alkyne cycloaddition",
+"synonyms": [
+"CuAAC",
+"copper(I)-catalysed alkyne-azide cycloaddition",
+"copper(I)-catalysed azide-alkyne click reaction",
+"copper(I)-catalysed azide-alkyne cycloaddition",
+"copper(I)-catalyzed alkyne-azide cycloaddition",
+"copper(I)-catalyzed azide-alkyne click reaction",
+"copper(I)-catalyzed azide-alkyne cycloaddition"
+]
+},
+"RXNO_0000271": {
+"label": "Fischer-Tropsch process",
+"synonyms": [
+"Fischer-Tropsch reaction",
+"Fischer-Tropsch synthesis"
+]
+},
+"RXNO_0000272": {
+"label": "hydroformylation",
+"synonyms": []
+},
+"RXNO_0000273": {
+"label": "retro-Diels-Alder reaction",
+"synonyms": [
+"retro Diels-Alder reaction"
+]
+},
+"RXNO_0000274": {
+"label": "retro-aldol addition",
+"synonyms": [
+"retro-aldol reaction"
+]
+},
+"RXNO_0000275": {
+"label": "Stork-Crabtree hydrogenation",
+"synonyms": []
+},
+"RXNO_0000276": {
+"label": "Aufbau reaction",
+"synonyms": [
+"\"Aufbau\" reaction",
+"'Aufbau' reaction",
+"Aufbau process"
+]
+},
+"RXNO_0000277": {
+"label": "hydroalumination",
+"synonyms": []
+},
+"RXNO_0000278": {
+"label": "hydrovinylation",
+"synonyms": [
+"1,2-hydrovinylation"
+]
+},
+"RXNO_0000279": {
+"label": "1,4-hydrovinylation",
+"synonyms": []
+},
+"RXNO_0000280": {
+"label": "alkene metathesis",
+"synonyms": [
+"Grubbs metathesis",
+"Grubbs reaction",
+"cross metathesis",
+"cross-metathesis",
+"olefin metathesis",
+"transalkylidenation"
+]
+},
+"RXNO_0000281": {
+"label": "alkyne metathesis",
+"synonyms": []
+},
+"RXNO_0000282": {
+"label": "enyne metathesis",
+"synonyms": []
+},
+"RXNO_0000283": {
+"label": "ring-closing enyne metathesis",
+"synonyms": [
+"ring closing enyne metathesis"
+]
+},
+"RXNO_0000284": {
+"label": "ring-opening metathesis",
+"synonyms": [
+"ring opening metathesis"
+]
+},
+"RXNO_0000285": {
+"label": "Luche reaction",
+"synonyms": []
+},
+"RXNO_0000286": {
+"label": "Luche reduction",
+"synonyms": []
+},
+"RXNO_0000287": {
+"label": "Lindgren oxidation",
+"synonyms": []
+},
+"RXNO_0000288": {
+"label": "Rosenmund-von Braun reaction",
+"synonyms": [
+"Rosenmund-von Braun synthesis"
+]
+},
+"RXNO_0000289": {
+"label": "Woehler reaction",
+"synonyms": [
+"Woehler synthesis",
+"Wohler reaction",
+"Wohler synthesis"
+]
+},
+"RXNO_0000290": {
+"label": "hydrosilylation",
+"synonyms": [
+"hydrosilation"
+]
+},
+"RXNO_0000291": {
+"label": "hydroamination",
+"synonyms": []
+},
+"RXNO_0000292": {
+"label": "hydroboration",
+"synonyms": []
+},
+"RXNO_0000293": {
+"label": "hydroboration-oxidation",
+"synonyms": []
+},
+"RXNO_0000294": {
+"label": "hydrometallation",
+"synonyms": [
+"hydrometalation"
+]
+},
+"RXNO_0000295": {
+"label": "hydrozirconation",
+"synonyms": []
+},
+"RXNO_0000296": {
+"label": "hydrostannylation",
+"synonyms": []
+},
+"RXNO_0000297": {
+"label": "hydrotelluration",
+"synonyms": []
+},
+"RXNO_0000298": {
+"label": "Fetizon oxidation",
+"synonyms": []
+},
+"RXNO_0000299": {
+"label": "Vorbrueggen condensation",
+"synonyms": [
+"Vorbrueggen glycosylation",
+"Vorbruggen condensation",
+"Vorbruggen glycosylation"
+]
+},
+"RXNO_0000300": {
+"label": "thiol-ene reaction",
+"synonyms": [
+"thiol-ene click reaction"
+]
+},
+"RXNO_0000301": {
+"label": "Yamamoto polymerisation",
+"synonyms": [
+"Yamamoto coupling",
+"Yamamoto polymerization"
+]
+},
+"RXNO_0000302": {
+"label": "thermal hydrosilylation",
+"synonyms": []
+},
+"RXNO_0000303": {
+"label": "photohydrosilylation",
+"synonyms": [
+"photo-hydrosilylation"
+]
+},
+"RXNO_0000304": {
+"label": "Julia-Kocienski olefination",
+"synonyms": [
+"Julia-Kocienski coupling",
+"Julia-Kocienski reaction"
+]
+},
+"RXNO_0000305": {
+"label": "seleno-Pummerer rearrangement",
+"synonyms": [
+"selenoxide Pummerer reaction"
+]
+},
+"RXNO_0000306": {
+"label": "intramolecular Heck reaction",
+"synonyms": [
+"intramolecular Heck-Mizoroki"
+]
+},
+"RXNO_0000307": {
+"label": "Mori-Ban indole synthesis",
+"synonyms": [
+"Mori-Ban indole reaction"
+]
+},
+"RXNO_0000308": {
+"label": "Yamaguchi lactonisation",
+"synonyms": [
+"Yamaguchi lactonization"
+]
+},
+"RXNO_0000309": {
+"label": "Yamaguchi esterification",
+"synonyms": []
+},
+"RXNO_0000310": {
+"label": "oxa-Diels-Alder reaction",
+"synonyms": [
+"oxa Diels-Alder cycloaddition",
+"oxa Diels-Alder reaction",
+"oxa-Diels-Alder cycloaddition",
+"oxo Diels-Alder cycloaddition",
+"oxo Diels-Alder reaction",
+"oxo-Diels-Alder cycloaddition",
+"oxo-Diels-Alder reaction"
+]
+},
+"RXNO_0000311": {
+"label": "Tsuji-Trost reaction",
+"synonyms": [
+"Trost allylation"
+]
+},
+"RXNO_0000312": {
+"label": "Clauson-Kaas reaction",
+"synonyms": [
+"Clauson-Kaas pyrrole synthesis"
+]
+},
+"RXNO_0000313": {
+"label": "hetero-Diels-Alder reaction",
+"synonyms": []
+},
+"RXNO_0000314": {
+"label": "",
+"synonyms": []
+},
+"RXNO_0000315": {
+"label": "",
+"synonyms": []
+},
+"RXNO_0000316": {
+"label": "palladium-catalysed carbon-carbon coupling reaction",
+"synonyms": []
+},
+"RXNO_0000317": {
+"label": "ester condensation reaction",
+"synonyms": []
+},
+"RXNO_0000318": {
+"label": "",
+"synonyms": []
+},
+"RXNO_0000319": {
+"label": "",
+"synonyms": []
+},
+"RXNO_0000320": {
+"label": "amino group deprotection",
+"synonyms": []
+},
+"RXNO_0000321": {
+"label": "amino group protection",
+"synonyms": []
+},
+"RXNO_0000322": {
+"label": "benzylamine protection",
+"synonyms": []
+},
+"RXNO_0000323": {
+"label": "hydroxyl group protection",
+"synonyms": []
+},
+"RXNO_0000324": {
+"label": "benzyl ether protection",
+"synonyms": []
+},
+"RXNO_0000325": {
+"label": "carboxylic acid protection",
+"synonyms": []
+},
+"RXNO_0000326": {
+"label": "Boc deprotection",
+"synonyms": []
+},
+"RXNO_0000327": {
+"label": "benzylamine deprotection",
+"synonyms": []
+},
+"RXNO_0000328": {
+"label": "silyl protection",
+"synonyms": []
+},
+"RXNO_0000329": {
+"label": "planned synthesis",
+"synonyms": []
+},
+"RXNO_0000330": {
+"label": "acetate protection",
+"synonyms": [
+"O-Ac protection"
+]
+},
+"RXNO_0000331": {
+"label": "substitution step",
+"synonyms": []
+},
+"RXNO_0000332": {
+"label": "aromatic substitution step",
+"synonyms": []
+},
+"RXNO_0000333": {
+"label": "Sandmeyer halogenation",
+"synonyms": []
+},
+"RXNO_0000334": {
+"label": "Sandmeyer pseudohalogenation",
+"synonyms": []
+},
+"RXNO_0000335": {
+"label": "reductive amination",
+"synonyms": []
+},
+"RXNO_0000336": {
+"label": "",
+"synonyms": []
+},
+"RXNO_0000337": {
+"label": "nitro reduction to amine",
+"synonyms": []
+},
+"RXNO_0000338": {
+"label": "amide reduction to amine",
+"synonyms": []
+},
+"RXNO_0000339": {
+"label": "alkene reduction to alkane",
+"synonyms": []
+},
+"RXNO_0000340": {
+"label": "amide N-alkylation",
+"synonyms": []
+},
+"RXNO_0000341": {
+"label": "aniline N-alkylation",
+"synonyms": []
+},
+"RXNO_0000342": {
+"label": "nitrile reduction to amine",
+"synonyms": []
+},
+"RXNO_0000343": {
+"label": "imine reduction to amine",
+"synonyms": []
+},
+"RXNO_0000344": {
+"label": "DEPRECATED alkene oxidative cleavage",
+"synonyms": []
+},
+"RXNO_0000345": {
+"label": "heteroaryl N-alkylation",
+"synonyms": []
+},
+"RXNO_0000346": {
+"label": "oxacycle synthesis",
+"synonyms": []
+},
+"RXNO_0000347": {
+"label": "azacycle synthesis",
+"synonyms": []
+},
+"RXNO_0000348": {
+"label": "thiacycle synthesis",
+"synonyms": []
+},
+"RXNO_0000349": {
+"label": "heterocycle synthesis",
+"synonyms": []
+},
+"RXNO_0000350": {
+"label": "alkyne reduction to alkane",
+"synonyms": []
+},
+"RXNO_0000351": {
+"label": "aryl reduction to cycloalkyl",
+"synonyms": []
+},
+"RXNO_0000352": {
+"label": "heteroaryl reduction to saturated heterocycle",
+"synonyms": []
+},
+"RXNO_0000353": {
+"label": "alcohol oxidation to carboxylic acid",
+"synonyms": []
+},
+"RXNO_0000354": {
+"label": "benzylic oxidation",
+"synonyms": []
+},
+"RXNO_0000355": {
+"label": "allylic oxidation",
+"synonyms": []
+},
+"RXNO_0000356": {
+"label": "Jones oxidation",
+"synonyms": []
+},
+"RXNO_0000357": {
+"label": "N-acylation to amide",
+"synonyms": []
+},
+"RXNO_0000358": {
+"label": "N-acylation to urea",
+"synonyms": []
+},
+"RXNO_0000359": {
+"label": "N-acylation to carbamate",
+"synonyms": []
+},
+"RXNO_0000360": {
+"label": "O-acylation to ester",
+"synonyms": []
+},
+"RXNO_0000361": {
+"label": "Pinner reaction",
+"synonyms": []
+},
+"RXNO_0000362": {
+"label": "nitrile alcoholysis",
+"synonyms": []
+},
+"RXNO_0000363": {
+"label": "amide to imidoyl chloride conversion",
+"synonyms": []
+},
+"RXNO_0000364": {
+"label": "alcohol to halide conversion",
+"synonyms": []
+},
+"RXNO_0000365": {
+"label": "carboxylic acid to acid chloride conversion",
+"synonyms": []
+},
+"RXNO_0000366": {
+"label": "nitrile to acid conversion",
+"synonyms": []
+},
+"RXNO_0000367": {
+"label": "carbonyl compound to imine conversion",
+"synonyms": []
+},
+"RXNO_0000368": {
+"label": "Crabbé homologation",
+"synonyms": [
+"Crabbe homologation"
+]
+},
+"RXNO_0000369": {
+"label": "Friedel-Crafts reaction",
+"synonyms": []
+},
+"RXNO_0000370": {
+"label": "Demko-Sharpless reaction",
+"synonyms": []
+},
+"RXNO_0000371": {
+"label": "Griess reaction",
+"synonyms": []
+},
+"RXNO_0000372": {
+"label": "heteroaryl N-arylation",
+"synonyms": []
+},
+"RXNO_0000373": {
+"label": "functional group addition step",
+"synonyms": []
+},
+"RXNO_0000374": {
+"label": "Chan-Lam coupling",
+"synonyms": [
+"Chan-Lam reaction",
+"Chan-Lam-Evans coupling",
+"Chan-Lam-Evans reaction"
+]
+},
+"RXNO_0000375": {
+"label": "",
+"synonyms": []
+},
+"RXNO_0000376": {
+"label": "Eschweiler-Clarke methylation",
+"synonyms": [
+"Eschweiler-Clarke reaction"
+]
+},
+"RXNO_0000377": {
+"label": "Scholl reaction",
+"synonyms": []
+},
+"RXNO_0000378": {
+"label": "intramolecular Scholl reaction",
+"synonyms": []
+},
+"RXNO_0000379": {
+"label": "intermolecular Scholl reaction",
+"synonyms": []
+},
+"RXNO_0000380": {
+"label": "Robinson annulation",
+"synonyms": []
+},
+"RXNO_0000381": {
+"label": "Tiffeneau-Demjanov rearrangement",
+"synonyms": []
+},
+"RXNO_0000382": {
+"label": "Demjanov rearrangement",
+"synonyms": []
+},
+"RXNO_0000383": {
+"label": "thiol-yne reaction",
+"synonyms": [
+"alkyne hydrothiolation"
+]
+},
+"RXNO_0000384": {
+"label": "cyclic alpha-haloketone Favorskii rearrangement",
+"synonyms": []
+},
+"RXNO_0000385": {
+"label": "Favorskii rearrangement",
+"synonyms": []
+},
+"RXNO_0000386": {
+"label": "Wallach degradation",
+"synonyms": []
+},
+"RXNO_0000387": {
+"label": "Seyferth-Gilbert homologation",
+"synonyms": []
+},
+"RXNO_0000388": {
+"label": "Seyferth-Gilbert aldehyde homologation",
+"synonyms": []
+},
+"RXNO_0000389": {
+"label": "Seyferth-Gilbert ketone homologation",
+"synonyms": []
+},
+"RXNO_0000390": {
+"label": "Seyferth-Gilbert-Bestmann homologation",
+"synonyms": [
+"Bestmann modification",
+"Ohira-Bestmann homologation",
+"Ohira-Bestmann modification"
+]
+},
+"RXNO_0000391": {
+"label": "Knorr pyrazole synthesis",
+"synonyms": []
+},
+"RXNO_0000392": {
+"label": "pyrazole synthesis",
+"synonyms": []
+},
+"RXNO_0000393": {
+"label": "quinoline synthesis",
+"synonyms": []
+},
+"RXNO_0000394": {
+"label": "Knorr quinoline synthesis",
+"synonyms": []
+},
+"RXNO_0000395": {
+"label": "indole synthesis",
+"synonyms": []
+},
+"RXNO_0000396": {
+"label": "Larock indole synthesis",
+"synonyms": [
+"Larock indolisation",
+"Larock indolization"
+]
+},
+"RXNO_0000397": {
+"label": "Pechmann pyrazole synthesis",
+"synonyms": []
+},
+"RXNO_0000398": {
+"label": "benzimidazole synthesis",
+"synonyms": []
+},
+"RXNO_0000399": {
+"label": "Phillips benzimidazole synthesis",
+"synonyms": [
+"Phillips benzimidazole condensation"
+]
+},
+"RXNO_0000400": {
+"label": "pyrimidine synthesis",
+"synonyms": []
+},
+"RXNO_0000401": {
+"label": "triazine synthesis",
+"synonyms": []
+},
+"RXNO_0000402": {
+"label": "Pinner pyrimidine synthesis",
+"synonyms": []
+},
+"RXNO_0000403": {
+"label": "Pinner triazine synthesis",
+"synonyms": []
+},
+"RXNO_0000404": {
+"label": "oxa-Pictet-Spengler reaction",
+"synonyms": []
+},
+"RXNO_0000405": {
+"label": "Prilezhaev epoxidation",
+"synonyms": [
+"Prileschajew reaction",
+"Prilezhaev reaction"
+]
+},
+"RXNO_0000406": {
+"label": "Appel halogenation",
+"synonyms": [
+"Appel reaction"
+]
+},
+"RXNO_0000407": {
+"label": "Appel iodination",
+"synonyms": []
+},
+"RXNO_0000408": {
+"label": "Appel chlorination",
+"synonyms": []
+},
+"RXNO_0000409": {
+"label": "Appel bromination",
+"synonyms": []
+},
+"RXNO_0000410": {
+"label": "Hofmann rearrangement",
+"synonyms": []
+},
+"RXNO_0000411": {
+"label": "Hofmann reaction",
+"synonyms": [
+"Hofmann degradation"
+]
+},
+"RXNO_0000412": {
+"label": "Newman-Kwart rearrangement",
+"synonyms": []
+},
+"RXNO_0000413": {
+"label": "Zincke nitration",
+"synonyms": []
+},
+"RXNO_0000414": {
+"label": "haloethanoate ester-aldehyde Darzens reaction",
+"synonyms": []
+},
+"RXNO_0000415": {
+"label": "haloethanoate ester-ketone Darzens reaction",
+"synonyms": []
+},
+"RXNO_0000418": {
+"label": "phthalimide protection",
+"synonyms": []
+},
+"RXNO_0000419": {
+"label": "phthalimide deprotection",
+"synonyms": []
+},
+"RXNO_0000420": {
+"label": "Kröhnke pyridine synthesis",
+"synonyms": [
+"Krohnke pyridine synthesis"
+]
+},
+"RXNO_0000421": {
+"label": "Gattermann chlorination",
+"synonyms": []
+},
+"RXNO_0000422": {
+"label": "Gattermann bromination",
+"synonyms": []
+},
+"RXNO_0000426": {
+"label": "aldehyde Barbier reaction",
+"synonyms": []
+},
+"RXNO_0000427": {
+"label": "ketone Barbier reaction",
+"synonyms": []
+},
+"RXNO_0000428": {
+"label": "pivaloyl protection",
+"synonyms": []
+},
+"RXNO_0000429": {
+"label": "pivaloyl deprotection",
+"synonyms": []
+},
+"RXNO_0000430": {
+"label": "hydroxy group deprotection",
+"synonyms": [
+"alcohol deprotection"
+]
+},
+"RXNO_0000431": {
+"label": "carboxylic acid to primary alcohol reduction",
+"synonyms": []
+},
+"RXNO_0000432": {
+"label": "tert-butyl protection",
+"synonyms": []
+},
+"RXNO_0000433": {
+"label": "carboxy group deprotection",
+"synonyms": []
+},
+"RXNO_0000434": {
+"label": "tert-butyl ester deprotection",
+"synonyms": []
+},
+"RXNO_0000435": {
+"label": "methyl ester deprotection",
+"synonyms": []
+},
+"RXNO_0000436": {
+"label": "ethyl ester deprotection",
+"synonyms": []
+},
+"RXNO_0000437": {
+"label": "molecular transformation objective",
+"synonyms": []
+},
+"RXNO_0000438": {
+"label": "molecular skeleton cleaving objective",
+"synonyms": []
+},
+"RXNO_0000439": {
+"label": "molecular ring formation objective",
+"synonyms": []
+},
+"RXNO_0000440": {
+"label": "molecular skeleton joining objective",
+"synonyms": []
+},
+"RXNO_0000441": {
+"label": "molecular rearrangement objective",
+"synonyms": []
+},
+"RXNO_0000442": {
+"label": "functional modification objective",
+"synonyms": []
+},
+"RXNO_0000443": {
+"label": "Sakurai reaction",
+"synonyms": [
+"Hosomi-Sakurai reaction"
+]
+},
+"RXNO_0000444": {
+"label": "Fries rearrangement",
+"synonyms": [
+"photo-Fries rearrangement"
+]
+},
+"RXNO_0000445": {
+"label": "ortho-Fries rearrangement",
+"synonyms": []
+},
+"RXNO_0000446": {
+"label": "para-Fries rearrangement",
+"synonyms": []
+},
+"RXNO_0000447": {
+"label": "Duff reaction",
+"synonyms": []
+},
+"RXNO_0000448": {
+"label": "molecular chain lengthening objective",
+"synonyms": []
+},
+"RXNO_0000449": {
+"label": "molecular ring breaking objective",
+"synonyms": []
+},
+"RXNO_0000450": {
+"label": "molecular ring contraction objective",
+"synonyms": []
+},
+"RXNO_0000451": {
+"label": "aldehyde Sakurai reaction",
+"synonyms": []
+},
+"RXNO_0000452": {
+"label": "ketone Sakurai reaction",
+"synonyms": []
+},
+"RXNO_0000453": {
+"label": "functional group modification objective",
+"synonyms": []
+},
+"RXNO_0000454": {
+"label": "end-of-chain chain shortening objective",
+"synonyms": []
+},
+"RXNO_0000455": {
+"label": "functional reduction objective",
+"synonyms": []
+},
+"RXNO_0000456": {
+"label": "addition objective",
+"synonyms": []
+},
+"RXNO_0000457": {
+"label": "molecular ring expansion objective",
+"synonyms": []
+},
+"RXNO_0000458": {
+"label": "molecular ring rearrangement objective",
+"synonyms": []
+},
+"RXNO_0000459": {
+"label": "acetoacetic ester synthesis",
+"synonyms": []
+},
+"RXNO_0000460": {
+"label": "intramolecular acyloin condensation",
+"synonyms": []
+},
+"RXNO_0000461": {
+"label": "intermolecular acyloin condensation",
+"synonyms": []
+},
+"RXNO_0000462": {
+"label": "molecular extrusion objective",
+"synonyms": []
+},
+"RXNO_0000463": {
+"label": "molecular fragmentation objective",
+"synonyms": []
+},
+"RXNO_0000464": {
+"label": "Pauson-Khand reaction",
+"synonyms": []
+},
+"RXNO_0000465": {
+"label": "fused-ring-system formation objective",
+"synonyms": []
+},
+"RXNO_0000466": {
+"label": "polymerisation objective",
+"synonyms": []
+},
+"RXNO_0000467": {
+"label": "Algar-Flynn-Oyamada reaction",
+"synonyms": []
+},
+"RXNO_0000468": {
+"label": "molecular substitution objective",
+"synonyms": []
+},
+"RXNO_0000470": {
+"label": "Allan-Robinson flavone synthesis",
+"synonyms": []
+},
+"RXNO_0000471": {
+"label": "Allan-Robinson isoflavone synthesis",
+"synonyms": []
+},
+"RXNO_0000472": {
+"label": "Amadori rearrangement",
+"synonyms": []
+},
+"RXNO_0000473": {
+"label": "Arens-van Dorp synthesis",
+"synonyms": []
+},
+"RXNO_0000474": {
+"label": "Auwers synthesis",
+"synonyms": []
+},
+"RXNO_0000475": {
+"label": "Allan-Robinson reaction",
+"synonyms": []
+},
+"RXNO_0000476": {
+"label": "Meyer-Schuster rearrangement",
+"synonyms": []
+},
+"RXNO_0000477": {
+"label": "Rupe rearrangement",
+"synonyms": []
+},
+"RXNO_0000478": {
+"label": "Still-Gennari modification",
+"synonyms": [
+"Still modification"
+]
+},
+"RXNO_0000479": {
+"label": "olefination",
+"synonyms": []
+},
+"RXNO_0000480": {
+"label": "Tebbe olefination",
+"synonyms": []
+},
+"RXNO_0000481": {
+"label": "Myers-Saito cyclisation",
+"synonyms": [
+"Myers-Saito cyclization",
+"Myers-Saito process",
+"Myers-Saito reaction"
+]
+},
+"RXNO_0000482": {
+"label": "Schmittel cyclisation",
+"synonyms": [
+"Schmittel cyclization"
+]
+},
+"RXNO_0000483": {
+"label": "Baudisch reaction",
+"synonyms": []
+},
+"RXNO_0000484": {
+"label": "deprotection objective",
+"synonyms": []
+},
+"RXNO_0000485": {
+"label": "protection objective",
+"synonyms": []
+},
+"RXNO_0000486": {
+"label": "molecular skeleton elimination objective",
+"synonyms": []
+},
+"RXNO_0000487": {
+"label": "molecular skeleton insertion objective",
+"synonyms": []
+},
+"RXNO_0000488": {
+"label": "joining with rearrangement objective",
+"synonyms": []
+},
+"RXNO_0000489": {
+"label": "functional group addition objective",
+"synonyms": []
+},
+"RXNO_0000490": {
+"label": "functional oxidation objective",
+"synonyms": []
+},
+"RXNO_0000491": {
+"label": "interrupted Nazarov cyclisation",
+"synonyms": [
+"interrupted Nazarov cyclization"
+]
+},
+"RXNO_0000492": {
+"label": "Bamberger rearrangement",
+"synonyms": []
+},
+"RXNO_0000493": {
+"label": "Bart reaction",
+"synonyms": []
+},
+"RXNO_0000494": {
+"label": "Bartoli indole synthesis",
+"synonyms": []
+},
+"RXNO_0000495": {
+"label": "Barton olefination",
+"synonyms": [
+"Barton olefin synthesis"
+]
+},
+"RXNO_0000496": {
+"label": "Barton-Zard reaction",
+"synonyms": [
+"Barton-Zard synthesis"
+]
+},
+"RXNO_0000497": {
+"label": "pyrrole synthesis",
+"synonyms": []
+},
+"RXNO_0000498": {
+"label": "Béchamp reduction",
+"synonyms": [
+"Bechamp reduction"
+]
+},
+"RXNO_0000499": {
+"label": "Beirut reaction",
+"synonyms": []
+},
+"RXNO_0000500": {
+"label": "Bénary reaction",
+"synonyms": [
+"Benary reaction"
+]
+},
+"RXNO_0000501": {
+"label": "Feist-Bénary synthesis",
+"synonyms": []
+},
+"RXNO_0000502": {
+"label": "Boulton-Katritzky rearrangement",
+"synonyms": []
+},
+"RXNO_0000503": {
+"label": "monocyclic Boulton-Katritzky rearrangement",
+"synonyms": []
+},
+"RXNO_0000504": {
+"label": "bicyclic Boulton-Katritzky rearrangement",
+"synonyms": []
+},
+"RXNO_0000505": {
+"label": "Mukaiyama-Hoshino method",
+"synonyms": []
+},
+"RXNO_0000506": {
+"label": "Nef synthesis",
+"synonyms": []
+},
+"RXNO_0000507": {
+"label": "Krapcho decarboxylation",
+"synonyms": [
+"Krapcho decarbalkoxylation"
+]
+},
+"RXNO_0000508": {
+"label": "Cadogan cyclization",
+"synonyms": [
+"Cadogan reaction",
+"Cadogan ring closure",
+"Cadogan ring-closure"
+]
+},
+"RXNO_0000509": {
+"label": "Cadogan indole synthesis",
+"synonyms": []
+},
+"RXNO_0000510": {
+"label": "Benkeser reduction",
+"synonyms": [
+"Benkeser reaction"
+]
+},
+"RXNO_0000511": {
+"label": "Madelung indole synthesis",
+"synonyms": [
+"Madelung synthesis"
+]
+},
+"RXNO_0000512": {
+"label": "Smith indole synthesis",
+"synonyms": [
+"Smith-modified Madelung synthesis"
+]
+},
+"RXNO_0000513": {
+"label": "Mumm rearrangement",
+"synonyms": []
+},
+"RXNO_0000514": {
+"label": "Chapman rearrangement",
+"synonyms": []
+},
+"RXNO_0000515": {
+"label": "Bergmann azlactone peptide synthesis",
+"synonyms": []
+},
+"RXNO_0000516": {
+"label": "Bergmann degradation",
+"synonyms": []
+},
+"RXNO_0000517": {
+"label": "terminal amino-acid residue cleaving reaction",
+"synonyms": []
+},
+"RXNO_0000518": {
+"label": "acridine synthesis",
+"synonyms": []
+},
+"RXNO_0000519": {
+"label": "Bernthsen acridine synthesis",
+"synonyms": [
+"Bernthsen reaction"
+]
+},
+"RXNO_0000520": {
+"label": "pyridine synthesis",
+"synonyms": []
+},
+"RXNO_0000521": {
+"label": "carbazole synthesis",
+"synonyms": []
+},
+"RXNO_0000522": {
+"label": "Betti reaction",
+"synonyms": [
+"Betti synthesis"
+]
+},
+"RXNO_0000523": {
+"label": "Bischler-Möhlau indole synthesis",
+"synonyms": [
+"Bischler reaction",
+"Bischler-Mohlau indole synthesis",
+"Bischler-Mohlau reaction",
+"Bischler-Möhlau reaction"
+]
+},
+"RXNO_0000524": {
+"label": "Camps quinoline synthesis",
+"synonyms": [
+"Camps cyclisation",
+"Camps cyclization"
+]
+},
+"RXNO_0000525": {
+"label": "Castro-Stephens coupling",
+"synonyms": []
+},
+"RXNO_0000526": {
+"label": "Chichibabin pyridine synthesis",
+"synonyms": []
+},
+"RXNO_0000527": {
+"label": "Chichibabin reaction",
+"synonyms": []
+},
+"RXNO_0000528": {
+"label": "Bodroux reaction",
+"synonyms": []
+},
+"RXNO_0000529": {
+"label": "Bogert-Cook synthesis",
+"synonyms": []
+},
+"RXNO_0000530": {
+"label": "Bohn-Schmidt reaction",
+"synonyms": []
+},
+"RXNO_0000531": {
+"label": "Boord olefin synthesis",
+"synonyms": []
+},
+"RXNO_0000532": {
+"label": "Borsche-Drechsel cyclisation",
+"synonyms": [
+"Borsche-Drechsel carbazole synthesis",
+"Borsche-Drechsel cyclization"
+]
+},
+"RXNO_0000533": {
+"label": "Bouveault aldehyde synthesis",
+"synonyms": []
+},
+"RXNO_0000534": {
+"label": "Bradsher cyclisation",
+"synonyms": [
+"Bradsher cyclization",
+"Bradsher cycloaddition"
+]
+},
+"RXNO_0000535": {
+"label": "Bradsher reaction",
+"synonyms": []
+},
+"RXNO_0000536": {
+"label": "Parham cyclisation",
+"synonyms": []
+},
+"RXNO_0000537": {
+"label": "Quelet reaction",
+"synonyms": []
+},
+"RXNO_0000538": {
+"label": "Chugaev reaction",
+"synonyms": []
+},
+"RXNO_0000539": {
+"label": "Cope elimination",
+"synonyms": [
+"Cope reaction"
+]
+},
+"RXNO_0000540": {
+"label": "Sugasawa reaction",
+"synonyms": []
+},
+"RXNO_0000541": {
+"label": "palladium-catalysed Kumada coupling",
+"synonyms": []
+},
+"RXNO_0000542": {
+"label": "nickel-catalysed Kumada coupling",
+"synonyms": []
+},
+"RXNO_0000543": {
+"label": "Eastwood reaction",
+"synonyms": []
+},
+"RXNO_0000544": {
+"label": "Saegusa oxidation",
+"synonyms": []
+},
+"RXNO_0000545": {
+"label": "Sandmeyer diphenylurea isatin synthesis",
+"synonyms": []
+},
+"RXNO_0000546": {
+"label": "Sandmeyer isonitrosoacetanilide isatin synthesis",
+"synonyms": []
+},
+"RXNO_0000547": {
+"label": "Sarett oxidation",
+"synonyms": []
+},
+"RXNO_0000548": {
+"label": "Sarett primary alcohol oxidation",
+"synonyms": []
+},
+"RXNO_0000549": {
+"label": "Sarett secondary alcohol oxidation",
+"synonyms": []
+},
+"RXNO_0000550": {
+"label": "Collins oxidation",
+"synonyms": []
+},
+"RXNO_0000551": {
+"label": "reductive imination",
+"synonyms": []
+},
+"RXNO_0000552": {
+"label": "Leuckart aldehyde reaction",
+"synonyms": []
+},
+"RXNO_0000553": {
+"label": "Leuckart ketone reaction",
+"synonyms": []
+},
+"RXNO_0000554": {
+"label": "Appel bromination with tetrabromomethane",
+"synonyms": []
+},
+"RXNO_0000555": {
+"label": "Appel bromination with bromine",
+"synonyms": []
+},
+"RXNO_0000556": {
+"label": "Corey-Fuchs terminal dibromoolefination",
+"synonyms": []
+},
+"RXNO_0000557": {
+"label": "obsolete: Heck-type reaction/cross-coupling",
+"synonyms": []
+},
+"RXNO_0000558": {
+"label": "obsolete: bromo Heck reaction/Liebeskind-Srogl coupling",
+"synonyms": []
+},
+"RXNO_0000559": {
+"label": "obsolete: chloro Heck reaction/Fukuyama coupling",
+"synonyms": []
+},
+"RXNO_0000560": {
+"label": "obsolete: iodo Heck reaction/chloride Finkelstein reaction",
+"synonyms": []
+},
+"RXNO_0000561": {
+"label": "obsolete: triflyloxy Heck reaction/bromide Finkelstein reaction",
+"synonyms": []
+},
+"RXNO_0000562": {
+"label": "obsolete: bromo Heck-type reaction/sulfonate ester Finkelstein reaction",
+"synonyms": []
+},
+"RXNO_0000563": {
+"label": "obsolete: chloro Heck-type reaction/Sandmeyer fluorination",
+"synonyms": []
+},
+"RXNO_0000564": {
+"label": "obsolete: acyclic Beckmann rearrangement/Sandmeyer chlorination",
+"synonyms": []
+},
+"RXNO_0000565": {
+"label": "obsolete: Baeyer–Emmerling indole synthesis/Sandmeyer bromination",
+"synonyms": []
+},
+"RXNO_0000566": {
+"label": "obsolete: bromo Sonogashira coupling/Sandmeyer iodination",
+"synonyms": []
+},
+"RXNO_0000567": {
+"label": "obsolete: bromo Suzuki coupling/iodo Heck reaction",
+"synonyms": []
+},
+"RXNO_0000568": {
+"label": "obsolete: bromo Suzuki-type coupling/triflyloxy Heck reaction",
+"synonyms": []
+},
+"RXNO_0000569": {
+"label": "obsolete: bromolactonization/bromo Heck-type reaction",
+"synonyms": []
+},
+"RXNO_0000570": {
+"label": "obsolete: chloro Sonogashira coupling/chloro Heck-type reaction",
+"synonyms": []
+},
+"RXNO_0000571": {
+"label": "obsolete: chloro Suzuki coupling/Heck-type reaction",
+"synonyms": []
+},
+"RXNO_0000572": {
+"label": "obsolete: chloro Suzuki-type coupling/bromo Heck reaction",
+"synonyms": []
+},
+"RXNO_0000573": {
+"label": "obsolete: chlorolactonization/chloro Heck reaction",
+"synonyms": []
+},
+"RXNO_0000574": {
+"label": "cyclic Beckmann rearrangement",
+"synonyms": []
+},
+"RXNO_0000575": {
+"label": "Dess-Martin aldehyde oxidation",
+"synonyms": [
+"aldehyde Dess-Martin oxidation"
+]
+},
+"RXNO_0000576": {
+"label": "Dess-Martin ketone oxidation",
+"synonyms": [
+"ketone Dess-Martin oxidation"
+]
+},
+"RXNO_0000577": {
+"label": "Friedlander quinoline synthesis",
+"synonyms": [
+"Friedlaender synthesis",
+"Friedlander synthesis",
+"Friedländer synthesis"
+]
+},
+"RXNO_0000578": {
+"label": "Gewald reaction",
+"synonyms": [
+"Gewald thiophene synthesis"
+]
+},
+"RXNO_0000579": {
+"label": "iodo Sonogashira coupling",
+"synonyms": []
+},
+"RXNO_0000580": {
+"label": "iodo Suzuki coupling",
+"synonyms": [
+"iodo Suzuki-Miyaura coupling"
+]
+},
+"RXNO_0000581": {
+"label": "iodo Suzuki-type coupling",
+"synonyms": [
+"iodo Suzuki-Miyaura-type coupling"
+]
+},
+"RXNO_0000582": {
+"label": "iodolactonization",
+"synonyms": [
+"iodolactonisation"
+]
+},
+"RXNO_0000583": {
+"label": "Niementowski quinazoline synthesis",
+"synonyms": []
+},
+"RXNO_0000584": {
+"label": "Niementowski quinoline synthesis",
+"synonyms": []
+},
+"RXNO_0000585": {
+"label": "Pomeranz–Fritsch reaction",
+"synonyms": [
+"Pomeranz–Fritsch cyclization",
+"Pomeranz–Fritsch isoquinoline synthesis"
+]
+},
+"RXNO_0000586": {
+"label": "Steglich esterification",
+"synonyms": []
+},
+"RXNO_0000587": {
+"label": "triflyloxy Sonogashira coupling",
+"synonyms": [
+"Triflyloxy Sonogashira coupling"
+]
+},
+"RXNO_0000588": {
+"label": "triflyloxy Suzuki coupling",
+"synonyms": [
+"Triflyloxy Suzuki coupling",
+"triflyloxy Suzuki-Miyaura coupling"
+]
+},
+"RXNO_0000589": {
+"label": "triflyloxy Suzuki-type coupling",
+"synonyms": [
+"Triflyloxy Suzuki-type coupling",
+"triflyloxy Suzuki-Miyaura-type coupling"
+]
+},
+"RXNO_0000590": {
+"label": "Wenker synthesis",
+"synonyms": [
+"Wenker aziridine synthesis"
+]
+},
+"RXNO_0000591": {
+"label": "Hinsberg thiophene synthesis",
+"synonyms": []
+},
+"RXNO_0000592": {
+"label": "Suzuki-type coupling",
+"synonyms": []
+},
+"RXNO_0000593": {
+"label": "halolactonization",
+"synonyms": [
+"halolactonisation"
+]
+},
+"RXNO_0000594": {
+"label": "Ciamician-Dennstedt rearrangement",
+"synonyms": []
+},
+"RXNO_0000595": {
+"label": "Claisen-Schmidt condensation",
+"synonyms": []
+},
+"RXNO_0000596": {
+"label": "obsolete: Combes quinoline synthesis/Conrad%E2%80%93Limpach_synthesis",
+"synonyms": []
+},
+"RXNO_0000597": {
+"label": "Corey-Bakshi-Shibata reduction",
+"synonyms": [
+"CBS reduction",
+"Corey-Itsuno reduction"
+]
+},
+"RXNO_0000598": {
+"label": "Johnson-Corey-Chaykovsky reaction",
+"synonyms": [
+"Corey-Chaykovsky reaction"
+]
+},
+"RXNO_0000599": {
+"label": "Johnson-Corey-Chaykovsky epoxide synthesis",
+"synonyms": []
+},
+"RXNO_0000600": {
+"label": "Johnson-Corey-Chaykovsky cyclopropane synthesis",
+"synonyms": []
+},
+"RXNO_0000601": {
+"label": "Johnson-Corey-Chaykovsky aziridine synthesis",
+"synonyms": []
+},
+"RXNO_0000602": {
+"label": "Johnson-Corey-Chaykovsky thiirane synthesis",
+"synonyms": []
+},
+"RXNO_0000603": {
+"label": "cross-coupling",
+"synonyms": []
+},
+"RXNO_0000604": {
+"label": "Liebeskind-Srogl coupling",
+"synonyms": []
+},
+"RXNO_0000605": {
+"label": "Fukuyama coupling",
+"synonyms": []
+},
+"RXNO_0000606": {
+"label": "chloride Finkelstein reaction",
+"synonyms": []
+},
+"RXNO_0000607": {
+"label": "bromide Finkelstein reaction",
+"synonyms": []
+},
+"RXNO_0000608": {
+"label": "sulfonate ester Finkelstein reaction",
+"synonyms": []
+},
+"RXNO_0000609": {
+"label": "Sandmeyer fluorination",
+"synonyms": []
+},
+"RXNO_0000610": {
+"label": "Sandmeyer chlorination",
+"synonyms": []
+},
+"RXNO_0000611": {
+"label": "Sandmeyer bromination",
+"synonyms": []
+},
+"RXNO_0000612": {
+"label": "Sandmeyer iodination",
+"synonyms": []
+},
+"RXNO_0000613": {
+"label": "imidazole synthesis",
+"synonyms": []
+},
+"RXNO_0000614": {
+"label": "indazole synthesis",
+"synonyms": []
+},
+"RXNO_0000615": {
+"label": "piperazine synthesis",
+"synonyms": []
+},
+"RXNO_0000616": {
+"label": "piperidine synthesis",
+"synonyms": []
+},
+"RXNO_0000617": {
+"label": "pyrrolidine synthesis",
+"synonyms": []
+},
+"RXNO_0000618": {
+"label": "Hofmann-Löffler-Freytag reaction",
+"synonyms": [
+"Hofmann-Löffler reaction"
+]
+},
+"RXNO_0000619": {
+"label": "Hofmann-Löffler-Freytag piperidine synthesis",
+"synonyms": []
+},
+"RXNO_0000620": {
+"label": "Hofmann-Löffler-Freytag pyrrolidine synthesis",
+"synonyms": []
+},
+"RXNO_0000621": {
+"label": "Hell-Volhard-Zelinsky reaction",
+"synonyms": [
+"Hell-Volhard-Zelinsky halogenation"
+]
+},
+"RXNO_0000622": {
+"label": "Meerwein-Ponndorf-Verley reduction of an aldehyde",
+"synonyms": []
+},
+"RXNO_0000623": {
+"label": "Meerwein-Ponndorf-Verley reduction of a ketone",
+"synonyms": []
+},
+"RXNO_0000624": {
+"label": "Heck-type reaction",
+"synonyms": []
+},
+"RXNO_0000625": {
+"label": "obsolete: bromo Heck reaction",
+"synonyms": []
+},
+"RXNO_0000626": {
+"label": "chloro Heck reaction",
+"synonyms": []
+},
+"RXNO_0000627": {
+"label": "iodo Heck reaction",
+"synonyms": []
+},
+"RXNO_0000628": {
+"label": "triflyloxy Heck reaction",
+"synonyms": []
+},
+"RXNO_0000629": {
+"label": "bromo Heck-type reaction",
+"synonyms": []
+},
+"RXNO_0000630": {
+"label": "chloro Heck-type reaction",
+"synonyms": []
+},
+"RXNO_0000631": {
+"label": "acyclic Beckmann rearrangement",
+"synonyms": []
+},
+"RXNO_0000632": {
+"label": "Baeyer–Emmerling indole synthesis",
+"synonyms": []
+},
+"RXNO_0000633": {
+"label": "bromo Sonogashira coupling",
+"synonyms": [
+"Bromo Sonogashira coupling"
+]
+},
+"RXNO_0000634": {
+"label": "bromo Suzuki coupling",
+"synonyms": [
+"Bromo Suzuki coupling",
+"bromo Suzuki-Miyaura coupling"
+]
+},
+"RXNO_0000635": {
+"label": "bromo Suzuki-type coupling",
+"synonyms": [
+"Bromo Suzuki-type coupling",
+"bromo Suzuki-Miyaura-type coupling"
+]
+},
+"RXNO_0000636": {
+"label": "bromolactonization",
+"synonyms": [
+"bromolactonisation"
+]
+},
+"RXNO_0000637": {
+"label": "chloro Sonogashira coupling",
+"synonyms": [
+"Chloro Sonogashira coupling"
+]
+},
+"RXNO_0000638": {
+"label": "chloro Suzuki coupling",
+"synonyms": [
+"Chloro Suzuki coupling",
+"chloro Suzuki-Miyaura coupling"
+]
+},
+"RXNO_0000639": {
+"label": "chloro Suzuki-type coupling",
+"synonyms": [
+"Chloro Suzuki-type coupling",
+"chloro Suzuki-Miyaura-type coupling"
+]
+},
+"RXNO_0000640": {
+"label": "chlorolactonization",
+"synonyms": [
+"chlorolactonisation"
+]
+},
+"RXNO_0000641": {
+"label": "Conrad-Limpach cyclisation",
+"synonyms": [
+"Conrad-Limpach cyclization",
+"Conrad-Limpach synthesis"
+]
+},
+"RXNO_0000642": {
+"label": "Combes quinoline synthesis",
+"synonyms": []
+},
+"RXNO_0000643": {
+"label": "Prato reaction",
+"synonyms": []
+},
+"RXNO_0000644": {
+"label": "Piancatelli rearrangement",
+"synonyms": []
+},
+"RXNO_0000645": {
+"label": "retro-Prato reaction",
+"synonyms": []
+},
+"RXNO_0000646": {
+"label": "Bingel reaction",
+"synonyms": []
+},
+"RXNO_0000647": {
+"label": "Wacker cyclisation",
+"synonyms": [
+"Wacker cyclization"
+]
+},
+"RXNO_0000648": {
+"label": "aza-Wacker cyclisation",
+"synonyms": [
+"aza-Wacker cyclization"
+]
+},
+"RXNO_0000649": {
+"label": "Lemieux-Johnson oxidation",
+"synonyms": []
+},
+"RXNO_0000650": {
+"label": "Malaprade reaction",
+"synonyms": []
+},
+"RXNO_0000651": {
+"label": "Fenton 1,2-glycol oxidation",
+"synonyms": []
+},
+"RXNO_0000652": {
+"label": "Fenton alpha-hydroxy carboxylic acid oxidation",
+"synonyms": []
+},
+"RXNO_0000653": {
+"label": "Fenton hydrogen peroxide reduction",
+"synonyms": []
+},
+"RXNO_0000654": {
+"label": "Mukaiyama hydration",
+"synonyms": []
+},
+"RXNO_0000655": {
+"label": "Favorskii reaction",
+"synonyms": [
+"Faworski-Babayan reaction"
+]
+},
+"RXNO_0000656": {
+"label": "Diimide reduction",
+"synonyms": []
+},
+"RXNO_0000657": {
+"label": "carbonyl group protection",
+"synonyms": []
+},
+"RXNO_0000658": {
+"label": "acetal protection",
+"synonyms": [
+"acetalisation",
+"acetalization"
+]
+},
+"RXNO_0000659": {
+"label": "Miyaura borylation",
+"synonyms": [
+"Miyaura boration",
+"Miyaura borylation reaction"
+]
+},
+"RXNO_0000660": {
+"label": "Corey-Winter elimination",
+"synonyms": [
+"Corey-Winter fragmentation",
+"Corey-Winter olefination",
+"Corey–Winter olefin synthesis"
+]
+},
+"RXNO_0000661": {
+"label": "Tsuji-Wilkinson decarbonylation",
+"synonyms": []
+},
+"RXNO_0000662": {
+"label": "Corey-Seebach reaction",
+"synonyms": [
+"Corey-Seebach Umpolung",
+"Seebach Umpolung"
+]
+},
+"RXNO_0000663": {
+"label": "nitroxide exchange reaction",
+"synonyms": []
+},
+"RXNO_0000664": {
+"label": "Baeyer pyridine synthesis",
+"synonyms": []
+},
+"RXNO_0000665": {
+"label": "Corey-Kim oxidation",
+"synonyms": [
+"Corey-Kim reaction"
+]
+},
+"RXNO_0000666": {
+"label": "Corey-Suggs oxidation",
+"synonyms": [
+"PCC oxidation"
+]
+},
+"RXNO_0000667": {
+"label": "Corey-Schmidt oxidation",
+"synonyms": [
+"PDC oxidation"
+]
+},
+"RXNO_0000668": {
+"label": "Albright-Goldman oxidation",
+"synonyms": []
+},
+"RXNO_0000669": {
+"label": "Rubottom oxidation",
+"synonyms": [
+"Rubottom reaction"
+]
+},
+"RXNO_0000670": {
+"label": "Groebke-Blackburn-Bienaymé reaction",
+"synonyms": [
+"GBB reaction",
+"GBB‐3CR reaction"
+]
+},
+"RXNO_0000671": {
+"label": "Baeyer oxindole synthesis",
+"synonyms": [
+"Baeyer indolinone synthesis"
+]
+},
+"RXNO_0000672": {
+"label": "Leimgruber-Batcho indole synthesis",
+"synonyms": [
+"Batcho-Leimgruber indole synthesis"
+]
+},
+"RXNO_0000673": {
+"label": "IBX oxidation",
+"synonyms": []
+},
+"RXNO_0000674": {
+"label": "decarboxylative cross-coupling",
+"synonyms": []
+},
+"RXNO_0000675": {
+"label": "Balsohn alkylation",
+"synonyms": []
+},
+"RXNO_0000676": {
+"label": "Kabachnik-Fields reaction",
+"synonyms": [
+"phospha-Mannich reaction"
+]
+},
+"RXNO_0000677": {
+"label": "Baekeland-Manasse-Lederer reaction",
+"synonyms": []
+},
+"RXNO_0000678": {
+"label": "Aston-Greenburg rearrangement",
+"synonyms": []
+},
+"RXNO_0000679": {
+"label": "Baddeley isomerization",
+"synonyms": []
+},
+"RXNO_0000680": {
+"label": "Fukuyama reduction",
+"synonyms": []
+},
+"RXNO_0000681": {
+"label": "Dötz reaction",
+"synonyms": [
+"Doetz reaction",
+"Wulff-Dötz reaction",
+"benzannulation reaction of Fischer carbene complexes"
+]
+},
+"RXNO_0000682": {
+"label": "Kulinkovich reaction",
+"synonyms": []
+},
+"RXNO_0000683": {
+"label": "Kulinkovich-de Meijere reaction",
+"synonyms": []
+},
+"RXNO_0000684": {
+"label": "Kulinkovich-Szymoniak reaction",
+"synonyms": []
+},
+"RXNO_0000686": {
+"label": "Jacobsen epoxidation",
+"synonyms": [
+"Jacobsen-Katsuki epoxidation"
+]
+},
+"RXNO_0000687": {
+"label": "Shi epoxidation",
+"synonyms": []
+},
+"RXNO_0000688": {
+"label": "Asinger reaction",
+"synonyms": [
+"Asinger thiazoline synthesis",
+"Asinger-4 component reaction (A-4CR)"
+]
+},
+"RXNO_0000689": {
+"label": "haloform reaction",
+"synonyms": [
+"Einhorn reaction",
+"Lieben reaction"
+]
+},
+"RXNO_0000690": {
+"label": "Atherton-Todd reaction",
+"synonyms": [
+"AT reaction"
+]
+},
+"RXNO_0000691": {
+"label": "Baeyer diarylmethane synthesis",
+"synonyms": []
+},
+"RXNO_0000692": {
+"label": "silyl deprotection",
+"synonyms": []
+}
+}

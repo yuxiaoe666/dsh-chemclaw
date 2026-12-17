@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# generated / scratch
+python/out/
+python/_tmp_struct/
+client/test/_out/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

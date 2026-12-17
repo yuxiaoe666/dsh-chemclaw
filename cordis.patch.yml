@@ -1,0 +1,34 @@
+# dsh-chemclaw —— 化学工作台（MCP server + skill + 分子画板）
+#
+# 安装：plugin_manager install_bundle target=<本目录绝对路径>
+# 三行都是 insert；路径用 !!js 从已安装包的位置解析，不写死本机路径。
+- insert:
+    # 1) 化学 MCP server（Python / stdio）：13 个工具，见 docs/TOOLS.md
+    - id: chemclaw-mcp
+      name: "@deepseek-ai/dsh-mcp-client"
+      config:
+        serverName: chem
+        transport: stdio
+        # 依赖：python >= 3.10 + python/requirements.txt 里的包（rdkit 等）
+        command: python
+        args:
+          - -u
+          - !!js process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:path').dirname(process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('dsh-chemclaw/package.json')), 'python', 'server.py')
+        env:
+          PYTHONIOENCODING: utf-8
+          PYTHONUTF8: "1"
+          # 可选覆盖（默认值都来自包自身路径）：
+          # CHEM_MCP_OUT_DIR: C:\where\you\want\images
+          # CHEM_MCP_WORKSPACE: C:\your\working\dir
+          # CHEM_MCP_ENABLE_CHEMBL: "1"    # 打开被封存的 ChEMBL 药物档案/活性表两个工具
+        toolCallTimeoutMs: 300000
+    # 2) 浏览器半：侧栏图标 + 分子画板（main / sidebar.panellist 插槽）
+    - id: chemclaw-board
+      name: dsh-chemclaw
+    # 3) 只注册本包自带的 skill（molecule-report），不扫描用户自定义目录
+    - id: chemclaw-skills
+      name: "@deepseek-ai/dsh-skill-filesystem"
+      config:
+        providerName: chemclaw
+        includeDefaultRoots: false
+        bundledSkillDir: !!js process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:path').dirname(process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('dsh-chemclaw/package.json')), 'skills')

@@ -1,0 +1,9 @@
+# dsh-chemclaw · chem MCP server dependencies
+# Python >= 3.10
+mcp>=1.26
+rdkit
+pillow
+requests
+pandas
+joblib
+tqdm
